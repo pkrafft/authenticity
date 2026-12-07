@@ -62,15 +62,14 @@ _Instructions: Make a ["pull request" in the Git repo](https://github.com/pkraff
 
 * Marshall McLuhan
 * Goffman's Presentation of Self in Everyday Life
-* The Ethics of Authenticity by Charles Taylor
 * "Authentic™: The Politics of Ambivalence in a Brand Culture" by Sarah Banet-Weiser
-* Minima Moralia by Theodor W. Adorno
 * Melvin Seeman (1966) Status and Identity: The Problem of Inauthenticity
 * Dick Hebdige (1979) Subculture: The Meaning of Style
 * Habermas
 * Kafka
 * Nietzsche
 * Adrian Franklin’s Tourism as an Ordering
+* Hegel?
 
 ## Other references and resources
 
