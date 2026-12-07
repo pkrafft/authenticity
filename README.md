@@ -55,6 +55,8 @@ _Instructions: Make a ["pull request" in the Git repo](https://github.com/pkraff
 * 2026 August 17
   * Marshall Berman (1972) The Politics of Authenticity: Radical Individualism and the Emergence of Modern Society
   * Charles Taylor (1991) The Ethics of Authenticity
+* 2026 December 7
+  * Theodor Adorno (1951) Minima Moralia: Reflections from Damaged Life
 
 ## What else is on our reading list? 
 
