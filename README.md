@@ -100,6 +100,7 @@ _Instructions: Make a ["pull request" in the Git repo](https://github.com/pkraff
 ## Other relevant people, groups, and projects
 
 * [Edinburgh MSc Digital Sociology/Social Data Science](https://study.ed.ac.uk/programmes/postgraduate-taught/936-digital-sociology)
+* [Centre for Historical Reconstruction Research (CfHRR)](https://www.eca.ed.ac.uk/groups-and-clusters/centre-historical-reconstruction-research-cfhrr)
 * [Simulacra, An exhibition by Zachary Eastwood-Bloom](https://www.museums.cam.ac.uk/events/simulacra)
 * [John Myatt's Genuine Fakes](https://www.genuine-fakes.com/)
 * [UKRI BRAID CREA-TEC Authenticity Unmasked: Unveiling AI-Driven Realities Through Art](https://crea-tec.weebly.com/authenticity_unmasked.html)
