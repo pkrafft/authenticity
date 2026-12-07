@@ -57,6 +57,10 @@ _Instructions: Make a ["pull request" in the Git repo](https://github.com/pkraff
   * Charles Taylor (1991) The Ethics of Authenticity
 * 2026 December 7
   * Theodor Adorno (1951) Minima Moralia: Reflections from Damaged Life
+* 2027 January 28
+  * Simmel (1903) “The Metropolis and Mental Life”
+  * Simmel (1908) “The Stranger”
+  * Watching: You Can See Everything (2026)
 
 ## What else is on our reading list? 
 
